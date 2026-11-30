@@ -1,0 +1,1 @@
+REQ-01: The system shall allow registered students to search the catalogue.
